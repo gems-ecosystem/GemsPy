@@ -110,3 +110,26 @@ Full documentation is hosted on Read the Docs: **[gemspy.readthedocs.io](https:/
 ## 📄 License
 
 Distributed under the **Mozilla Public License 2.0**. See [LICENSE](LICENSE) for details.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md), the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
+The [developer guide](https://gemspy.readthedocs.io/en/latest/developer-guide/) gives the local commands for formatting, type checking and the documentation.
+
+## 💬 Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/GemsPy/issues) of this repository.
+
+Mailing list and chat channel: TO BE CONFIRMED BY THE MAINTAINERS.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+## 🔒 Security
+
+Do not report a vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) of the GEMS project.
+
+## 🏷️ Releases
+
+Published versions are listed on the [releases page](https://github.com/gems-ecosystem/GemsPy/releases) and on [PyPI](https://pypi.org/project/gemspy/). Changes are described in the [changelog](https://gemspy.readthedocs.io/en/latest/CHANGELOG/).
