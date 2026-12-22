@@ -28,6 +28,7 @@ path = [
   "pyproject.toml",
   "uv.lock",
   "docs/**.md",
+  "docs/images/gems-logo.svg",
   "docs/images/gemsV2.png",
   "docs/images/gemsV2cropped.png",
   "docs/images/gems_favicon.png",
