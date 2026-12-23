@@ -12,12 +12,13 @@
 
 version = 1
 
-# Files without a license header: formats without comments, documentation,
-# images, test data, and the expected outputs that the tests compare byte
-# for byte.
-# Not listed, on purpose: .github/workflows/publish.yml, which starts with the
-# comments of the GitHub starter workflow python-publish.yml (MIT). It is
-# listed in THIRD-PARTY.md.
+# Files without a license header: formats without comments, documentation and
+# images.
+# Not listed, on purpose:
+# - .github/workflows/publish.yml, which starts with the comments of the GitHub
+#   starter workflow python-publish.yml (MIT). It is listed in THIRD-PARTY.md.
+# - the data files and expected outputs under tests/ (.csv, .dat, .mps, .tsv and
+#   .txt), until their origin is confirmed.
 [[annotations]]
 path = [
   ".gitignore",
@@ -35,11 +36,6 @@ path = [
   "docs/images/logo.png",
   "docs/stylesheets/extra.css",
   "grammar/README.md",
-  "tests/**.csv",
-  "tests/**.dat",
-  "tests/**.mps",
-  "tests/**.tsv",
-  "tests/**.txt",
 ]
 SPDX-FileCopyrightText = "Copyright (c) 2024, RTE (https://www.rte-france.com)"
 SPDX-License-Identifier = "MPL-2.0"
