@@ -111,6 +111,8 @@ Full documentation is hosted on Read the Docs: **[gemspy.readthedocs.io](https:/
 
 Distributed under the **Mozilla Public License 2.0**. See [LICENSE](LICENSE) for details.
 
+GemsPy was started by [RTE](https://www.rte-france.com). Thanks to all its contributors, listed in [AUTHORS.txt](AUTHORS.txt).
+
 ---
 
 ## 🤝 Contributing
