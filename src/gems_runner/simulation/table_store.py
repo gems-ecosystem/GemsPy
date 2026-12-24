@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """Storage behind a ``SimulationTable``: the table and the results of its
 components and outputs read their rows through a ``_TableStore``, whatever the

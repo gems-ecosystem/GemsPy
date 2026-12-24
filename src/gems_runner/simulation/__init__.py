@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 from .couplings import CouplingRow, build_couplings, dump_couplings
 from .optimization import (

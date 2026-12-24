@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 from typing import Dict, List, Optional, Set
 
 from gems_craft.expression import ExpressionNode, literal

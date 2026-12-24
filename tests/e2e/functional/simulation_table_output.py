@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """Reading the simulation table that run_study writes to disk, and comparing
 a stored table with the same table in memory."""
