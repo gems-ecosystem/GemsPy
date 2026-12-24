@@ -124,6 +124,8 @@ The [developer guide](https://gemspy.readthedocs.io/en/latest/developer-guide/) 
 
 Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/GemsPy/issues) of this repository.
 
+General contact: <gems-ecosystem@rte-france.com>
+
 Mailing list and chat channel: TO BE CONFIRMED BY THE MAINTAINERS.
 
 Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
