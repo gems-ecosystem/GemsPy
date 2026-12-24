@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """A time shift, time index, time sum bound or set index must be time-independent
 and contain no variable, port field or time operator, and a time shift, time index

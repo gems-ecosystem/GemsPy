@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 site_name: GemsPy - a Python interpreter for GEMS
 repo_url: https://github.com/AntaresSimulatorTeam/GemsPy

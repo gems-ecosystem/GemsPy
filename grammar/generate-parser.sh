@@ -10,7 +10,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 script_file=$(readlink -f -- "$0")
 script_dir=$(dirname -- "${script_file}")

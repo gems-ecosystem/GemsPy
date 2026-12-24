@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """
 This file tests that the modeller is able to generate investment problems problems as a single LP problem. Look at `integration/test_benders_decomposed.py` for the generation of decomposed forms of the problem

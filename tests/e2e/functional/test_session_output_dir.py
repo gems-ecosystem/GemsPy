@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 """E2E test: a session given an output_dir stores its results on disk, block
 by block as they are solved, and returns the stored table."""
