@@ -6,7 +6,7 @@ The Python dependencies are installed by `uv` from `pyproject.toml` and `uv.lock
 
 | File | Content | Used in | Rights holder | License or terms of use |
 |---|---|---|---|---|
-| `.github/workflows/publish.yml` | Lines 1 to 7 are the comments of the GitHub starter workflow [`python-publish.yml`](https://github.com/actions/starter-workflows/blob/988cccd442c473a2a89d6793baf896c191a10002/ci/python-publish.yml). The rest of the workflow was written for this repository | Release publication to PyPI | GitHub | [MIT](https://github.com/actions/starter-workflows/blob/main/LICENSE), text below |
+| `.github/workflows/publish.yml` | Adapted from the GitHub starter workflow [`python-publish.yml`](https://github.com/actions/starter-workflows/blob/988cccd442c473a2a89d6793baf896c191a10002/ci/python-publish.yml). Lines 1 to 7 are its comments, unchanged | Release publication to PyPI | GitHub | [MIT](https://github.com/actions/starter-workflows/blob/main/LICENSE), text below |
 
 ## MIT License (actions/starter-workflows)
 
