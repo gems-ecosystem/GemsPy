@@ -136,4 +136,4 @@ Do not report a vulnerability in a public issue. Follow the [security policy](ht
 
 ## 🏷️ Releases
 
-Published versions are listed on the [releases page](https://github.com/gems-ecosystem/GemsPy/releases) and on [PyPI](https://pypi.org/project/gemspy/). Changes are described in the [changelog](https://gemspy.readthedocs.io/en/latest/CHANGELOG/).
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/GemsPy/releases) and on [PyPI](https://pypi.org/project/gemspy/). Changes are described in the [changelog](https://gemspy.readthedocs.io/en/latest/CHANGELOG/).
