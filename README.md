@@ -99,7 +99,7 @@ The [Getting started](https://gemspy.readthedocs.io/en/latest/getting-started/) 
 
 ## 🔗 Link with Antares Simulator
 
-GemsPy is part of the **Antares** project, but its implementation is completely independent from the [Antares Simulator](https://antares-simulator.readthedocs.io/en/latest/user-guide/modeler/01-overview-modeler/) software. It was initially designed to prototype the next features of Antares, but its structuring and development practices have produced a high-quality, self-supporting codebase. It is now maintained to bring the flexibility of the GEMS modelling language and interpreter to Python users, and to keep exploring its potential.
+GemsPy is part of the **Antares** project, but its implementation is completely independent from the [Antares Simulator](https://antares-simulator.readthedocs.io/en/latest/reference/modeler/01-overview-modeler/) software. It was initially designed to prototype the next features of Antares, but its structuring and development practices have produced a high-quality, self-supporting codebase. It is now maintained to bring the flexibility of the GEMS modelling language and interpreter to Python users, and to keep exploring its potential.
 
 ---
 
@@ -110,3 +110,30 @@ Full documentation is hosted on Read the Docs: **[gemspy.readthedocs.io](https:/
 ## 📄 License
 
 Distributed under the **Mozilla Public License 2.0**. See [LICENSE](LICENSE) for details.
+
+GemsPy was started by [RTE](https://www.rte-france.com). Thanks to all its contributors, listed in [AUTHORS.txt](AUTHORS.txt).
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md), the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
+The [developer guide](https://gemspy.readthedocs.io/en/latest/developer-guide/) gives the local commands for formatting, type checking and the documentation.
+
+## 💬 Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/GemsPy/issues) of this repository.
+
+General contact: <gems-ecosystem@rte-france.com>
+
+Mailing list and chat channel: TO BE CONFIRMED BY THE MAINTAINERS.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+## 🔒 Security
+
+Do not report a vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) of the GEMS project.
+
+## 🏷️ Releases
+
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/GemsPy/releases) and on [PyPI](https://pypi.org/project/gemspy/). Changes are described in the [changelog](https://gemspy.readthedocs.io/en/latest/CHANGELOG/).
